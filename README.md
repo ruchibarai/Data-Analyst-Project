@@ -44,3 +44,7 @@ Tools: Power BI, Power Query, DAX
 Problems Solved: Identified high-churn customer segments, analyzed factors associated with customer loss, and highlighted potential retention risks to support data-driven decisions.
 
 Screenshot/Demo:
+
+Customer Churn Analysis & Retention Dashboard: https://github.com/ruchibarai/Data-Analyst-Project/blob/main/Snapshot%20Customer%20Churn%20Analysis%20%26%20Retention%20Dashboard.jpeg
+
+Customer Behavior Anaysis: https://github.com/ruchibarai/Data-Analyst-Project/blob/main/Snapshot%20Customer%20Behavior%20Anaysis.jpeg
