@@ -32,3 +32,15 @@ IT Service Desk Workload & Support Analysis: https://github.com/ruchibarai/Data-
 
 IT SERVICE DESK & INCIDENT ANALYTICS DASHBOARD: 
 https://github.com/ruchibarai/Data-Analyst-Project/blob/main/Snapshot%20IT%20Service%20Desk%20Performance%20%26%20SLA%20Analysis.png
+
+■ Customer Churn Analysis & Retention Dashboard | Power BI
+
+Customer churn is a major challenge for businesses because losing customers can affect revenue and long-term growth. This project analyzes customer data to understand churn patterns, identify high-risk customer segments, and explore factors associated with customer loss.
+
+Developed a two-page interactive Power BI dashboard to monitor churn and retention performance and analyze customer behaviour.
+
+Tools: Power BI, Power Query, DAX
+
+Problems Solved: Identified high-churn customer segments, analyzed factors associated with customer loss, and highlighted potential retention risks to support data-driven decisions.
+
+Screenshot/Demo:
