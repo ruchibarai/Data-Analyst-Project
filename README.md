@@ -16,6 +16,7 @@ https://github.com/ruchibarai/Data-Analyst-Project/blob/main/Snapshot%20IPL%20Pe
 https://github.com/ruchibarai/Data-Analyst-Project/blob/main/Snapshot%20IPL%20Performance%20Analytical%20Dashboard%203.png
 
 https://github.com/ruchibarai/Data-Analyst-Project/blob/main/Snapshot%20IPL%20Performance%20Analytical%20Dashboard%204.png
+====================================================================================================================================================================
 
 ■ Meta platform Update and Performance | SQL
 
@@ -32,6 +33,7 @@ IT Service Desk Workload & Support Analysis: https://github.com/ruchibarai/Data-
 
 IT SERVICE DESK & INCIDENT ANALYTICS DASHBOARD: 
 https://github.com/ruchibarai/Data-Analyst-Project/blob/main/Snapshot%20IT%20Service%20Desk%20Performance%20%26%20SLA%20Analysis.png
+====================================================================================================================================================================
 
 ■ Customer Churn Analysis & Retention Dashboard | Power BI
 
@@ -48,3 +50,4 @@ Screenshot/Demo:
 Customer Churn Analysis & Retention Dashboard: https://github.com/ruchibarai/Data-Analyst-Project/blob/main/Snapshot%20Customer%20Churn%20Analysis%20%26%20Retention%20Dashboard.jpeg
 
 Customer Behavior Anaysis: https://github.com/ruchibarai/Data-Analyst-Project/blob/main/Snapshot%20Customer%20Behavior%20Anaysis.jpeg
+====================================================================================================================================================================
